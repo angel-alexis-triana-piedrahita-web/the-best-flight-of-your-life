@@ -1,9 +1,20 @@
+# The Best Flight of Your Life ✈️
 
-THE BEST FLIGHT OF YOUR LIFE
+Proyecto Week-02 JavaScript Moderno
 
-App simple de planificación de viajes
-Hecha en HTML, CSS y JavaScript
-Lista para abrir en Visual Studio
+Dominio: App de planificación de viajes
 
-Cómo ejecutar:
-Abrir index.html
+## Funcionalidades
+- Crear viajes
+- Eliminar viajes
+- Activar/Inactivar viajes
+- Búsqueda por texto
+- Estadísticas con reduce
+- Persistencia con LocalStorage
+- Inmutabilidad
+- Programación funcional
+- Array methods
+- Spread operator
+- DOM manipulation
+
+Cumple todos los requisitos del Proyecto Week-02

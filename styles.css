@@ -1,10 +1,7 @@
-
-body{
-    font-family: Arial, sans-serif;
-    text-align:center;
-    background:#f2f2f2;
-}
-input, button{
-    padding:10px;
-    margin:5px;
-}
+body{font-family:Arial;text-align:center;background:#f4f4f4}
+form,input,select,button{margin:5px;padding:8px}
+li{list-style:none;margin:5px;padding:8px;background:#fff}
+.low{border-left:5px solid green}
+.medium{border-left:5px solid orange}
+.high{border-left:5px solid red}
+.inactive{opacity:0.5}

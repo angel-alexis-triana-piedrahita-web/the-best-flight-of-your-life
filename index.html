@@ -1,21 +1,35 @@
-
 <!DOCTYPE html>
-<html lang="es">
+<html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <title>The Best Flight of Your Life</title>
-    <link rel="stylesheet" href="styles.css">
+<meta charset="UTF-8">
+<title>The Best Flight of Your Life ✈️</title>
+<link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    <h1>The Best Flight of Your Life ✈️</h1>
-    <p>App simple de planificación de viajes</p>
+<h1>The Best Flight of Your Life ✈️</h1>
+<p>Travel planning collection app</p>
 
-    <input type="text" id="destino" placeholder="Destino">
-    <input type="date" id="fecha">
-    <button onclick="guardarViaje()">Guardar viaje</button>
+<form id="travel-form">
+<input type="text" id="name" placeholder="Destination" required>
+<input type="date" id="date" required>
+<select id="priority">
+<option value="low">Low</option>
+<option value="medium">Medium</option>
+<option value="high">High</option>
+</select>
+<select id="category">
+<option value="beach">Beach</option>
+<option value="city">City</option>
+<option value="mountain">Mountain</option>
+</select>
+<button type="submit">Save Trip</button>
+</form>
 
-    <ul id="lista"></ul>
+<input type="text" id="search" placeholder="Search trips">
 
-    <script src="script.js"></script>
+<div id="stats"></div>
+<ul id="list"></ul>
+
+<script src="script.js"></script>
 </body>
 </html>
